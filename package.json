@@ -1,0 +1,42 @@
+{
+  "name": "4may2",
+  "version": "1.1.0",
+  "description": "A well-structured Node.js utility library and application scaffold with zero runtime dependencies.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js",
+    "test": "jest --coverage",
+    "test:watch": "jest --watch",
+    "lint": "eslint src/ tests/",
+    "lint:fix": "eslint src/ tests/ --fix",
+    "docs": "jsdoc src/ -d docs/api"
+  },
+  "keywords": [
+    "utility",
+    "helpers",
+    "nodejs",
+    "scaffold"
+  ],
+  "author": "jay-fibi <jay.gohil@fibilabs.tech>",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0",
+    "nodemon": "^3.1.0",
+    "jsdoc": "^4.0.3"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "coverageDirectory": "coverage",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/index.js"
+    ]
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  }
+}
