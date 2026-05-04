@@ -1,92 +1,55 @@
-# Java Console Calculator
+# Java Calculator
 
-A clean, well-structured Java console application that performs the four basic arithmetic operations: **addition**, **subtraction**, **multiplication**, and **division**.
-
----
-
-## Project Structure
-
-```
-.
-├── README.md
-└── src/
-    ├── Calculator.java   # Core arithmetic logic
-    └── Main.java         # Console UI & entry point
-```
-
----
+A simple console-based Java Calculator application that supports basic arithmetic operations.
 
 ## Features
 
-| Feature | Detail |
-|---|---|
-| Addition | `a + b` |
-| Subtraction | `a - b` |
-| Multiplication | `a × b` |
-| Division | `a ÷ b` with division-by-zero guard |
-| Input validation | Re-prompts on non-numeric input |
-| Coloured output | ANSI colours for a friendlier terminal experience |
+- ➕ Addition
+- ➖ Subtraction
+- ✖️ Multiplication
+- ➗ Division (with division-by-zero error handling)
 
----
+## Files
 
-## Requirements
+| File | Description |
+|------|-------------|
+| `Calculator.java` | Core calculator class with arithmetic methods |
+| `Main.java` | Console UI for user interaction |
 
-- **Java 14+** (uses switch expressions)
-- No external dependencies
+## How to Run
 
----
-
-## Compile & Run
-
+### Compile
 ```bash
-# 1. Compile both source files
-javac src/Calculator.java src/Main.java -d out
-
-# 2. Run the application
-java -cp out Main
+javac Calculator.java Main.java
 ```
 
----
+### Run
+```bash
+java Main
+```
 
-## Example Session
+## Example Usage
 
 ```
-╔══════════════════════════════════╗
-║       Java Console Calculator    ║
-╚══════════════════════════════════╝
+==========================================
+       Welcome to Java Calculator         
+==========================================
 
-─── Select an Operation ───
+Select an operation:
   1. Addition       (+)
   2. Subtraction    (-)
-  3. Multiplication (×)
-  4. Division       (÷)
+  3. Multiplication (*)
+  4. Division       (/)
   5. Exit
-Your choice: 1
-Enter first number : 12
-Enter second number: 7.5
 
-  12.0000 + 7.50000 = 19
+Enter your choice (1-5): 1
+Enter first number: 10
+Enter second number: 5
 
-─── Select an Operation ───
-Your choice: 4
-Enter first number : 10
-Enter second number: 0
-
-  Error: Division by zero is not allowed.
+Result: 10.00 + 5.00 = 15.00
 ```
-
----
 
 ## Error Handling
 
-| Scenario | Behaviour |
-|---|---|
-| Division by zero | Throws `ArithmeticException`; caught and displayed as a friendly message |
-| Non-numeric input | `NumberFormatException` caught; user is re-prompted |
-| Invalid menu choice | Displays an error and re-shows the menu |
-
----
-
-## License
-
-MIT
+- Division by zero is caught and a friendly error message is displayed.
+- Invalid input (non-numeric) is handled gracefully without crashing.
